@@ -21,9 +21,3 @@ Install the Bundler version in `Gemfile.lock`, then run:
 bundle install
 bundle exec jekyll serve
 ```
-
-## Attribution
-
-Based on [AcadHomepage](https://github.com/RayeRen/acad-homepage.github.io), with a layout inspired by [Minimal Light](https://github.com/yaoyao-liu/minimal-light). The upstream license is retained in `LICENSE`.
-
-The local icon sprite uses glyphs from the template-bundled Font Awesome 5 Free (Fonticons, Inc.) and Academicons (James Walsh); the source font licenses are SIL OFL 1.1. Paper-figure sources are recorded in `docs/paper-figure-sources.json`.
