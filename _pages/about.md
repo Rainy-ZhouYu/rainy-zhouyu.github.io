@@ -3,27 +3,47 @@ permalink: /
 layout: default
 ---
 <section class="section about" id="about">
-  <h2>About me</h2>
-  <p>I am a Ph.D. candidate in the <a href="https://www.polyu.edu.hk/dsai/">Department of Data Science and Artificial Intelligence</a> at <a href="https://www.polyu.edu.hk/">The Hong Kong Polytechnic University</a>, working with <a href="https://www.polyu.edu.hk/dsai/people/academic-staff/tankaychen/">Prof. Kay Chen Tan</a>, <a href="https://wuxingyu-ai.github.io/">Prof. Xingyu Wu</a>, and <a href="https://www.jibinwu.com/">Prof. Jibin Wu</a> in <a href="https://www.mindlab-ai.com/team">MIND Lab</a>. Before joining PolyU, I received my M.S. in Control Science and Engineering from the Department of Artificial Intelligence, School of Automation, <a href="https://www.csu.edu.cn/">Central South University</a>, in 2023. In 2023, I was also a visiting student at the School of Information and Communications Engineering, <a href="https://www.xjtu.edu.cn/">Xi'an Jiaotong University</a>.</p>
-  <p>My research focuses on <strong>model reuse and merging for large foundation models</strong>, <strong>causal learning</strong>, <strong>federated/distributed learning</strong>, and <strong>evolutionary optimization (learning to optimize)</strong>. My earlier work studied optimization for federated learning in next-generation communication systems. For anything about research, resources, and other related matters, please feel free to contact me via <strong>email (<a href="mailto:zy-yu.zhou@connect.polyu.hk">zy-yu.zhou@connect.polyu.hk</a>)</strong>. I would be delighted to exchange ideas on <strong>LLM model reuse (i.e., model merging, model selection, and large-small model collaborations), AI/LLM for optimization, AI/LLM-assisted optimization, federated learning, evolutionary computation for complex optimization problems, and AI for 6G communication systems (i.e., low earth orbit)</strong>.</p>
-  <p>Additionally, we welcome you to follow MIND Lab’s official WeChat account for the latest research updates, recruitment information, and more: <strong>MINDLAB POLYU</strong>.</p>
+  <div>
+    <h2>About me</h2>
+    <p>I’m a Ph.D. candidate in the <a href="https://www.polyu.edu.hk/dsai/">Department of Data Science and Artificial Intelligence</a> at <a href="https://www.polyu.edu.hk/">The Hong Kong Polytechnic University</a>. At <a href="https://www.mindlab-ai.com/team">MIND Lab</a>, I work with <a href="https://www.polyu.edu.hk/dsai/people/academic-staff/tankaychen/">Prof. Kay Chen Tan</a>, <a href="https://wuxingyu-ai.github.io/">Prof. Xingyu Wu</a>, and <a href="https://www.jibinwu.com/">Prof. Jibin Wu</a>.</p>
+    <p>In 2023, I earned my M.S. in Control Science and Engineering from <a href="https://www.csu.edu.cn/">Central South University</a> and spent time as a visiting student at <a href="https://www.xjtu.edu.cn/">Xi’an Jiaotong University</a>. My earlier work focused on optimizing federated learning for next-generation communication systems.</p>
+    <p>I welcome discussions about reusing large language models, AI for optimization, evolutionary computation, and federated learning for 6G and low Earth orbit satellites. <a href="mailto:{{ site.author.email }}">Email me ↗</a></p>
+    <p class="wechat">For lab news and recruitment, follow <strong>MINDLAB POLYU</strong> on WeChat.</p>
+  </div>
+  <figure class="identity">
+    <div class="portrait-frame"><img class="portrait" src="{{ '/images/yu-zhou.jpg' | relative_url }}" width="520" height="756" alt="Portrait of Yu Zhou"></div>
+    <figcaption>{% include profile-icon.html name="location" %} Hong Kong SAR, China</figcaption>
+  </figure>
 </section>
 <section class="section" id="research">
   <h2>Research interests</h2>
   <dl class="research-list">
-    <div><dt>Foundation models</dt><dd>Model selection and model merging; vision-language models; model collaboration of small and large models.</dd></div>
-    <div><dt>Causal learning</dt><dd>Causal discovery with language models; evaluating causal learning capabilities; causality-based machine learning.</dd></div>
-    <div><dt>Intelligent optimization</dt><dd>Multi-objective optimization; bilevel optimization; evolutionary optimization; transfer optimization.</dd></div>
-    <div><dt>Federated learning</dt><dd>Communication efficiency; incentive mechanisms; data heterogeneity; model heterogeneity.</dd></div>
+    <div>
+      <dt><svg viewBox="0 0 44 44" aria-hidden="true"><path d="m2 12 20-9 20 9-20 9zM2 21l20 9 20-9M2 30l20 9 20-9"/></svg>Foundation models</dt>
+      <dd>Model selection and merging, vision-language models, and collaboration between small and large models.</dd>
+    </div>
+    <div>
+      <dt><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="9" cy="10" r="6"/><circle cx="35" cy="14" r="6"/><circle cx="18" cy="35" r="6"/><path d="m15 11 11 2-3-5m3 5-5 3M10 16l5 10-5-2m5 2 2-5m14-2-8 9 1-6m-1 6 6-1"/></svg>Causal learning</dt>
+      <dd>Causal discovery with language models, evaluation of causal reasoning, and machine learning based on causality.</dd>
+    </div>
+    <div>
+      <dt><svg viewBox="0 0 44 44" aria-hidden="true"><g transform="rotate(-32 22 22)"><ellipse cx="22" cy="22" rx="22" ry="15"/><ellipse cx="22" cy="22" rx="15" ry="10"/><ellipse cx="22" cy="22" rx="8" ry="5"/><circle cx="22" cy="22" r="1"/></g></svg>Intelligent optimization</dt>
+      <dd>Multi-objective, bilevel, evolutionary, and transfer optimization, including learning to optimize.</dd>
+    </div>
+    <div>
+      <dt><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="7"/><circle cx="22" cy="5" r="4"/><circle cx="6" cy="17" r="4"/><circle cx="12" cy="37" r="4"/><circle cx="38" cy="17" r="4"/><circle cx="32" cy="37" r="4"/><path d="M22 9v6M10 18l5 2m14 0 5-2M14 34l4-6m8 0 4 6"/></svg>Federated learning</dt>
+      <dd>Communication efficiency, incentive mechanisms, and differences in data and models across distributed clients.</dd>
+    </div>
   </dl>
 </section>
+{% include news-photos.html %}
 <section class="section" id="selected-publications">
   <div class="section-heading"><h2>Selected publications</h2><a href="#publications">All publications <span aria-hidden="true">↓</span></a></div>
   {% include selected-publications.html %}
   <p class="corresponding">* Corresponding author.</p>
 </section>
 <section class="section" id="publications">
-  <h2>Publications</h2>
+  <h2>All publications</h2>
   {% include publications.html %}
 </section>
 <section class="section" id="education">

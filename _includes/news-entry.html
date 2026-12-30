@@ -1,0 +1,24 @@
+{% assign link = item.url %}
+{% if item.paper %}
+  {% assign paper = site.data.publications | where: 'id', item.paper | first %}
+  {% assign link = paper.url %}
+{% endif %}
+<li class="news-story{% if item.image %} illustrated{% endif %}">
+  <div class="news-copy">
+    <div class="news-meta">
+      <time datetime="{{ item.month }}">{{ item.month | append: '-01' | date: '%b %Y' }}</time>
+      {% if item.location %}<span>{{ item.location | escape }}</span>{% endif %}
+    </div>
+    <h3>{% if link %}<a href="{{ link | escape }}">{{ item.title | escape }} ↗</a>{% else %}{{ item.title | escape }}{% endif %}</h3>
+    {% if item.text %}{{ item.text | markdownify }}{% endif %}
+  </div>
+  {% if item.image %}
+  <figure class="news-image">
+    <img src="{{ item.image | relative_url | escape }}" alt="{{ item.image_alt | default: item.title | escape }}"{% if item.image_width and item.image_height %} width="{{ item.image_width }}" height="{{ item.image_height }}"{% endif %} loading="lazy" decoding="async">
+    <button type="button" hidden aria-haspopup="dialog" aria-label="Enlarge photo — {{ item.image_caption | default: item.title | escape }}">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+    </button>
+    <figcaption hidden>{{ item.image_caption | default: item.title | escape }}</figcaption>
+  </figure>
+  {% endif %}
+</li>

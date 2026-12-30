@@ -1,0 +1,26 @@
+{
+  "note": "The navigation uses the original PNGs served by the two institutions. The favicon embeds the lab icon on a white background. All marks belong to their respective institutions.",
+  "logos": [
+    {
+      "name": "The Hong Kong Polytechnic University",
+      "page": "https://www.polyu.edu.hk/about-polyu/university-identity/",
+      "url": "https://www.polyu.edu.hk/assets/img/main-logo-3x.png",
+      "asset": "images/affiliations/polyu.png",
+      "sha256": "2859ea619487fff85b45711eafbe1e5fe4738ee4fc773457f7d8bc073b752a03"
+    },
+    {
+      "name": "MIND Lab",
+      "page": "https://www.mindlab-ai.com/",
+      "url": "https://static.wixstatic.com/media/57e244_1d2901d649c34d6f9ce37a75285a42f1~mv2.png/v1/fill/w_310,h_240,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Mind_Lab_%E4%B8%BBLOGO_2400x1800_edited_edited_p.png",
+      "asset": "images/affiliations/mindlab.png",
+      "sha256": "8c89d0ddb975c69d5c2d605247f9d3864ed2034923019cb0fcc05b07acc1c5b4"
+    },
+    {
+      "name": "MIND Lab favicon",
+      "page": "https://www.mindlab-ai.com/",
+      "url": "https://static.wixstatic.com/media/57e244_1d2901d649c34d6f9ce37a75285a42f1%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/57e244_1d2901d649c34d6f9ce37a75285a42f1%7Emv2.png",
+      "asset": "assets/favicon.svg",
+      "sha256": "bab4327c7030d9dfc772b9b22b6696e40cb8aceffdcf296784f9e79b97676ffd"
+    }
+  ]
+}

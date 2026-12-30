@@ -3,6 +3,8 @@ main:
     url: '#about'
   - title: Research
     url: '#research'
+  - title: News
+    url: '#news'
   - title: Publications
     url: '#selected-publications'
   - title: Education

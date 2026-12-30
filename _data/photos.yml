@@ -1,0 +1,7 @@
+# Add photos to images/photos/. This file is optional.
+# To customize a caption, use the exact filename as the key.
+# filename.jpg:
+#   caption: ''
+#   alt: ''
+#   credit: ''
+#   source: ''

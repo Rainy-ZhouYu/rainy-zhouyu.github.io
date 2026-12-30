@@ -1,18 +1,33 @@
-<div class="profile-identity">
-  <img class="portrait" src="{{ '/images/yu-zhou.jpg' | relative_url }}" width="180" height="216" alt="Portrait of Yu Zhou">
-  <div class="profile-name">
-    <h1>Yu Zhou</h1>
-    <p class="position">Ph.D. Candidate</p>
+<section class="hero" aria-labelledby="profile-name">
+  <div class="wrap hero-inner">
+    <div class="introduction">
+      <div class="eyebrow">
+        <span class="beacon"></span>Ph.D. Candidate
+        <span class="slash">/</span> <a href="https://www.mindlab-ai.com/team">MIND Lab</a>
+        <span class="slash">/</span> <a href="https://www.polyu.edu.hk/">PolyU HK</a>
+      </div>
+      <h1 id="profile-name">Yu Zhou</h1>
+      <a class="affiliation" href="https://www.polyu.edu.hk/">The Hong Kong Polytechnic University</a>
+      <p>My research focuses on merging and reusing foundation models, causal learning, federated learning, and evolutionary optimization.</p>
+      <div class="actions">
+        <a class="cta" href="#selected-publications">View publications <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
+        <div class="social">
+          <a href="mailto:{{ site.author.email }}" aria-label="Email"><svg class="mail" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg></a>
+          <a href="https://scholar.google.com.hk/citations?user=9n9QCAIAAAAJ&amp;hl=en" aria-label="Google Scholar">{% include profile-icon.html name="scholar" %}</a>
+          <a href="https://github.com/Rainy-ZhouYu" aria-label="GitHub">{% include profile-icon.html name="github" %}</a>
+          <a href="https://www.researchgate.net/profile/Yu-Zhou-156" aria-label="ResearchGate">{% include profile-icon.html name="researchgate" %}</a>
+        </div>
+      </div>
+    </div>
+    <figure class="landscape" hidden>
+      <canvas aria-hidden="true"></canvas>
+      <figcaption>
+        <button type="button" class="motion" aria-label="Pause animation">
+          <svg class="pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 4v8m5-8v8"/></svg>
+          <svg class="play" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5v9L12 8Z" fill="currentColor" stroke="none"/></svg>
+        </button>
+        <span>Fig. 01</span> Optimization landscape
+      </figcaption>
+    </figure>
   </div>
-</div>
-<div class="profile-contact">
-  <ul class="profile-details">
-    <li><span class="profile-detail">{% include profile-icon.html name="location" %}<span>Hong Kong SAR, China</span></span></li>
-    <li><a class="profile-detail" href="https://www.polyu.edu.hk/">{% include profile-icon.html name="university" %}<span>The Hong Kong Polytechnic University</span></a></li>
-    <li><a class="profile-detail" href="https://www.mindlab-ai.com/team">{% include profile-icon.html name="lab" %}<span>MIND Lab · DSAI</span></a></li>
-    <li><a class="profile-detail" href="mailto:zy-yu.zhou@connect.polyu.hk">{% include profile-icon.html name="email" %}<span>Email</span></a></li>
-    <li><a class="profile-detail" href="https://github.com/Rainy-ZhouYu">{% include profile-icon.html name="github" %}<span>GitHub</span></a></li>
-    <li><a class="profile-detail" href="https://scholar.google.com.hk/citations?user=9n9QCAIAAAAJ&amp;hl=en">{% include profile-icon.html name="scholar" %}<span>Google Scholar</span></a></li>
-    <li><a class="profile-detail" href="https://www.researchgate.net/profile/Yu-Zhou-156">{% include profile-icon.html name="researchgate" %}<span>ResearchGate</span></a></li>
-  </ul>
-</div>
+</section>
