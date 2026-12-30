@@ -33,7 +33,7 @@
           <span><span data-recent>{{ paper.dataset.recent }}</span> in the last 30 days</span>
         </div>
         <div class="dataset-date">As of <time datetime="{{ paper.dataset.as_of }}">{{ paper.dataset.as_of | date: '%b %-d, %Y' }}</time>
-          <a href="{{ paper.dataset.snapshot | relative_url }}" title="Original Model Pulse chart · {{ paper.dataset.as_of }}" target="_blank" rel="noopener">{{ paper.dataset.as_of | date: '%b %Y' }} chart ↗</a>
+          <a class="chart-preview" href="{{ paper.dataset.snapshot | relative_url }}" title="View Model Pulse chart · {{ paper.dataset.as_of }}">{{ paper.dataset.as_of | date: '%b %Y' }} chart</a>
         </div>
         {% endif %}
       </div>

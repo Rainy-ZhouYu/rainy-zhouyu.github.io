@@ -215,8 +215,8 @@ h1 {
 .selected-paper.no-image { grid-template-columns: 1fr; }
 .paper-figure a { position: relative; display: block; cursor: zoom-in; overflow: hidden; border-radius: 10px; }
 /* Blend the figures' white canvas into the backdrop, including in the enlarged view. */
-.paper-figure a, .viewer:not(.viewing-photo) .figure-scroll { isolation: isolate; background: var(--mist-blue); }
-.paper-figure img, .viewer:not(.viewing-photo) .figure-scroll img { mix-blend-mode: multiply; }
+.paper-figure a, .viewer:not(.viewing-photo, .viewing-chart) .figure-scroll { isolation: isolate; background: var(--mist-blue); }
+.paper-figure img, .viewer:not(.viewing-photo, .viewing-chart) .figure-scroll img { mix-blend-mode: multiply; }
 .paper-figure img { width: 100%; aspect-ratio: 1.72; object-fit: contain; padding: 12px; transition: transform .3s; }
 .paper-figure a:hover img { transform: scale(1.04); }
 .paper-figure svg {
@@ -309,9 +309,9 @@ svg.download-plot {
   stroke: none; fill: #43434a; font: 500 11px var(--mono); overflow: visible;
   cursor: crosshair; touch-action: pan-y;
 }
-/* Keep the snapshot subdued while the live chart loads, or if it is unavailable. */
-:root:not([data-theme="light"]) .download-snapshot { isolation: isolate; background: #071420; }
-:root:not([data-theme="light"]) .download-snapshot img {
+/* Use the same dark treatment for the fallback chart and its enlarged preview. */
+:root:not([data-theme="light"]) :is(.download-snapshot, .viewing-chart .figure-scroll) { isolation: isolate; background: #071420; }
+:root:not([data-theme="light"]) :is(.download-snapshot, .viewing-chart .figure-scroll) img {
   filter: invert(1) hue-rotate(180deg) contrast(.97) saturate(.78) brightness(.85);
   mix-blend-mode: screen;
 }
@@ -506,8 +506,8 @@ svg.download-plot {
 .news-image svg { width: 34px; height: 34px; padding: 8px; color: white; background: #071421b8; border-radius: 7px; }
 .news-image:has(button:hover) img { transform: scale(1.025); }
 .news-image button:hover svg { background: var(--bg); color: var(--accent); }
-.viewing-photo .figure-scroll { background: var(--surface); }
-.viewing-photo .figure-scroll img { padding: 0; }
+:is(.viewing-photo, .viewing-chart) .figure-scroll { background: var(--surface); }
+:is(.viewing-photo, .viewing-chart) .figure-scroll img { padding: 0; }
 .earlier-news { margin-top: 24px; }
 .earlier-news summary { width: fit-content; color: var(--accent); font-weight: 550; font-size: .9rem; cursor: pointer; list-style: none; }
 .earlier-news summary::-webkit-details-marker { display: none; }

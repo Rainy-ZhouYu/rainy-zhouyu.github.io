@@ -75,8 +75,9 @@
     function showImage(figure, source, label) {
       const target = viewer.querySelector('.viewer-tools a');
       const preview = figure.querySelector('img');
+      viewer.classList.toggle('viewing-chart', figure.classList.contains('download-chart'));
       viewer.classList.toggle('viewing-photo', figure.classList.contains('news-image'));
-      viewer.querySelector('h3').textContent = figure.querySelector('figcaption').textContent;
+      viewer.querySelector('h3').textContent = figure.querySelector('figcaption')?.textContent || preview.alt;
       target.hidden = !source;
       if (source) target.href = source.href;
       else target.removeAttribute('href');
@@ -86,12 +87,16 @@
       setZoom(false);
       viewer.showModal();
     }
-    document.querySelectorAll('.paper-figure a').forEach(link => {
+    document.querySelectorAll('.paper-figure a, .chart-preview').forEach(link => {
       link.setAttribute('aria-haspopup', 'dialog');
       link.addEventListener('click', event => {
         if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
         event.preventDefault();
-        showImage(link.closest('figure'), link.closest('article').querySelector('.paper-title a'), 'Read paper ↗');
+        if (link.classList.contains('chart-preview')) {
+          showImage(link.closest('.dataset-paper').querySelector('.download-chart'), link, 'Original PNG ↗');
+        } else {
+          showImage(link.closest('figure'), link.closest('article').querySelector('.paper-title a'), 'Read paper ↗');
+        }
       });
     });
     document.querySelectorAll('.news-image button').forEach(button => {
