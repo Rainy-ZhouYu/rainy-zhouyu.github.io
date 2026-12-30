@@ -20,19 +20,23 @@ layout: default
   <dl class="research-list">
     <div>
       <dt><svg viewBox="0 0 44 44" aria-hidden="true"><path d="m2 12 20-9 20 9-20 9zM2 21l20 9 20-9M2 30l20 9 20-9"/></svg>Foundation models</dt>
-      <dd>Model selection and merging, vision-language models, and collaboration between small and large models.</dd>
+      <dd>Model merging and reuse, model selection, vision-language models, and collaboration between small and large models.</dd>
+    </div>
+    <div>
+      <dt><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M4 4v35h36M5 30l8-10m5-1 6 4m5-1 5-7"/><circle cx="15" cy="17" r="3"/><circle cx="27" cy="25" r="3"/><path d="M35 2q1 7 7 7-6 1-7 7-1-6-7-7 6 0 7-7Z"/></svg>AI for optimization</dt>
+      <dd>Learning to optimize, selecting algorithms automatically, and using large language models to generate candidate solutions.</dd>
     </div>
     <div>
       <dt><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="9" cy="10" r="6"/><circle cx="35" cy="14" r="6"/><circle cx="18" cy="35" r="6"/><path d="m15 11 11 2-3-5m3 5-5 3M10 16l5 10-5-2m5 2 2-5m14-2-8 9 1-6m-1 6 6-1"/></svg>Causal learning</dt>
       <dd>Causal discovery with language models, evaluation of causal reasoning, and machine learning based on causality.</dd>
     </div>
     <div>
-      <dt><svg viewBox="0 0 44 44" aria-hidden="true"><g transform="rotate(-32 22 22)"><ellipse cx="22" cy="22" rx="22" ry="15"/><ellipse cx="22" cy="22" rx="15" ry="10"/><ellipse cx="22" cy="22" rx="8" ry="5"/><circle cx="22" cy="22" r="1"/></g></svg>Intelligent optimization</dt>
-      <dd>Multi-objective, bilevel, evolutionary, and transfer optimization, including learning to optimize.</dd>
-    </div>
-    <div>
       <dt><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="7"/><circle cx="22" cy="5" r="4"/><circle cx="6" cy="17" r="4"/><circle cx="12" cy="37" r="4"/><circle cx="38" cy="17" r="4"/><circle cx="32" cy="37" r="4"/><path d="M22 9v6M10 18l5 2m14 0 5-2M14 34l4-6m8 0 4 6"/></svg>Federated learning</dt>
       <dd>Communication efficiency, incentive mechanisms, and differences in data and models across distributed clients.</dd>
+    </div>
+    <div>
+      <dt><svg viewBox="0 0 44 44" aria-hidden="true"><g transform="rotate(-32 22 22)"><ellipse cx="22" cy="22" rx="22" ry="15"/><ellipse cx="22" cy="22" rx="15" ry="10"/><ellipse cx="22" cy="22" rx="8" ry="5"/><circle cx="22" cy="22" r="1"/></g></svg>Evolutionary optimization</dt>
+      <dd>Evolutionary algorithms for multi-objective, bilevel, and transfer optimization.</dd>
     </div>
   </dl>
 </section>
