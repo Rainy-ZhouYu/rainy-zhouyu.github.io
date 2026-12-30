@@ -15,11 +15,18 @@
   figure_caption: 'LEGO-LLM · Framework overview'
 - id: causalbn
   title: 'CausalBN-Bench: A Comprehensive Benchmark for Causal Learning Capability of LLMs'
-  authors: '<strong>Y. Zhou</strong>, X. Wu, B. Huang, J. Wu, L. Feng, K. C. Tan'
+  authors: '<strong>Y. Zhou</strong>, X. Wu, J. Wu, L. Feng, K. C. Tan'
   venue: IEEE Transactions on Artificial Intelligence
-  details: 'Early access, doi: 10.1109/TAI.2026.3703427'
+  short_venue: IEEE TAI
+  details: '7(11), 5892–5907'
   year: 2026
   url: https://ieeexplore.ieee.org/abstract/document/11563437
+  dataset:
+    id: IEEERainy/CausalBN-Bench
+    as_of: '2026-12-30'
+    total: 2036
+    recent: 406
+    snapshot: /images/papers/causalbn-downloads-2026-12-30.png
   group: Foundation models & causal learning
 - id: hm3
   title: 'HM3: Hierarchical Multi-Objective Model Merging for Pretrained Models'

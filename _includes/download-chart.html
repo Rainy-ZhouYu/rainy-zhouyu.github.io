@@ -1,0 +1,20 @@
+<figure class="download-chart" aria-label="{{ include.dataset.id | escape }} download history">
+  <a class="download-snapshot" href="https://modelpulse.ifsp.dev/dataset/{{ include.dataset.id }}" aria-label="Open the interactive download chart on Model Pulse">
+    <img src="{{ include.dataset.snapshot | relative_url }}" alt="Cumulative downloads through {{ include.dataset.as_of }}, from Model Pulse" width="2254" height="1050" loading="lazy">
+  </a>
+  <div class="download-panel" hidden>
+    <div class="download-controls">
+      <div role="group" aria-label="Download metric">
+        <button type="button" data-metric="dl30" aria-pressed="false">Rolling 30d</button>
+        <button type="button" data-metric="dl_all" aria-pressed="true">All time</button>
+      </div>
+      <div role="group" aria-label="Chart period">
+        <button type="button" data-range="3" aria-label="3 months" aria-pressed="false">3M</button>
+        <button type="button" data-range="6" aria-label="6 months" aria-pressed="false">6M</button>
+        <button type="button" data-range="12" aria-label="1 year" aria-pressed="true">1Y</button>
+        <button type="button" data-range="0" aria-label="Full history" aria-pressed="false">All</button>
+      </div>
+    </div>
+    <svg class="download-plot" role="slider" aria-label="Dataset download history" aria-valuemin="0" tabindex="0"></svg>
+  </div>
+</figure>

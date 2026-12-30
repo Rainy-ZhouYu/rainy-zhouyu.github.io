@@ -16,13 +16,28 @@
   <h3>{{ group.name | escape }}</h3>
   <ol class="publication-list">
     {% for paper in group.items %}
-    <li data-year="{{ paper.year }}" data-venue="{{ paper.short_venue | escape }}">
+    <li data-year="{{ paper.year }}" data-venue="{{ paper.short_venue | escape }}"{% if paper.dataset %} id="{{ paper.dataset.id | split: '/' | last | slugify }}" class="dataset-paper" data-hub-id="{{ paper.dataset.id | escape }}"{% endif %}>
       <span class="pub-year">{{ paper.year }}</span>
       <div>
         {% if paper.url %}<a class="pub-title" href="{{ paper.url }}">{{ paper.title | escape }} <span aria-hidden="true">↗</span></a>{% else %}<span class="pub-title">{{ paper.title | escape }}</span>{% endif %}
         <p>{{ paper.authors }}</p>
         <p>{{ paper.venue | escape }}{% if paper.details %}, {{ paper.details }}{% endif %}{% if paper.status %} · <span class="distinction">{{ paper.status }}</span>{% endif %}{% if paper.distinction %} · <span class="distinction">{{ paper.distinction }}</span>{% endif %}</p>
+        {% if paper.dataset %}
+        <div class="paper-links dataset-links">
+          <a href="https://huggingface.co/datasets/{{ paper.dataset.id }}">Hugging Face ↗</a>
+          <a href="https://modelpulse.ifsp.dev/dataset/{{ paper.dataset.id }}">Model Pulse ↗</a>
+        </div>
+        <div class="dataset-stats">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>
+          <strong><span data-total>{{ paper.dataset.total }}</span> downloads</strong>
+          <span><span data-recent>{{ paper.dataset.recent }}</span> in the last 30 days</span>
+        </div>
+        <div class="dataset-date">As of <time datetime="{{ paper.dataset.as_of }}">{{ paper.dataset.as_of | date: '%b %-d, %Y' }}</time>
+          <a href="{{ paper.dataset.snapshot | relative_url }}" title="Original Model Pulse chart · {{ paper.dataset.as_of }}" target="_blank" rel="noopener">{{ paper.dataset.as_of | date: '%b %Y' }} chart ↗</a>
+        </div>
+        {% endif %}
       </div>
+      {% if paper.dataset %}{% include download-chart.html dataset=paper.dataset %}{% endif %}
     </li>
     {% endfor %}
   </ol>
