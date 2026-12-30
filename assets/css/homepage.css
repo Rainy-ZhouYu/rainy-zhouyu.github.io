@@ -309,6 +309,35 @@ svg.download-plot {
   stroke: none; fill: #43434a; font: 500 11px var(--mono); overflow: visible;
   cursor: crosshair; touch-action: pan-y;
 }
+/* Keep the snapshot subdued while the live chart loads, or if it is unavailable. */
+:root:not([data-theme="light"]) .download-snapshot { isolation: isolate; background: #071420; }
+:root:not([data-theme="light"]) .download-snapshot img {
+  filter: invert(1) hue-rotate(180deg) contrast(.97) saturate(.78) brightness(.85);
+  mix-blend-mode: screen;
+}
+:root:not([data-theme="light"]) .download-panel {
+  --plot-blue: #83adf2;
+  background: #101b28; color: #c1cfdf; border-color: #293b50; box-shadow: none;
+}
+:root:not([data-theme="light"]) .download-controls > div {
+  background: #0b1420; border-color: #29394d; box-shadow: none;
+}
+:root:not([data-theme="light"]) .download-controls button:hover { background: #20334a; }
+:root:not([data-theme="light"]) .download-controls button[aria-pressed="true"] {
+  background: #e4c483; color: #221d12; box-shadow: none;
+}
+:root:not([data-theme="light"]) .download-controls button:focus-visible { outline-color: var(--plot-blue); }
+/* Override SVG presentation colors so switching themes preserves the selected point and range. */
+:root:not([data-theme="light"]) .download-plot { fill: #9fb2c8; }
+:root:not([data-theme="light"]) .download-plot > line { stroke: #304259; }
+:root:not([data-theme="light"]) .download-plot > line:first-child { stroke: #51647b; }
+:root:not([data-theme="light"]) .download-plot polygon { fill: var(--plot-blue); opacity: .12; }
+:root:not([data-theme="light"]) .download-plot polyline { stroke: #101b28; }
+:root:not([data-theme="light"]) .download-plot polyline + polyline { stroke: var(--plot-blue); }
+:root:not([data-theme="light"]) .download-plot circle { fill: var(--plot-blue); stroke: #101b28; }
+:root:not([data-theme="light"]) .download-plot g line { stroke: #7b94b0; }
+:root:not([data-theme="light"]) .download-plot rect { fill: #1b2d43; stroke: #506e94; }
+:root:not([data-theme="light"]) .download-plot g text { fill: #e2edfc; }
 @container (max-width: 445px) {
   .download-panel { padding: 10px; font-size: .69rem; }
   .download-controls button { padding-inline: 6px; }
